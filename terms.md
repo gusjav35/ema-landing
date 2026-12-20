@@ -2,7 +2,7 @@
 
 **Última actualización:** 1 de julio de 2026
 
-Al usar Ema aceptás estos términos. Si no estás de acuerdo con alguno, por favor no uses la aplicación. Los términos aplican tanto al plan gratuito como al plan pago. Si tenés alguna duda escribinos a **appsdevlabs@gmail.com**.
+Al usar Ema aceptas estos términos. Si no estás de acuerdo con alguno, por favor no uses la aplicación. Los términos aplican tanto al plan gratuito como al plan pago. Si tienes alguna duda escríbenos a **appsdevlabs@gmail.com**.
 
 ---
 
@@ -24,7 +24,7 @@ Ema ofrece contenido diario, un ritual antes de dormir y herramientas para acomp
 
 ## 3. Quién puede usar Ema
 
-Ema está diseñada para adultos que la usen junto a sus hijos, nietos, sobrinos u otros niños a su cargo. Al crear un perfil de un niño confirmás que sos su padre, madre, tutor legal o tenés autorización de éstos.
+Ema está diseñada para adultos que la usen junto a sus hijos, nietos, sobrinos u otros niños a su cargo. Al crear un perfil de un niño confirmas que eres su padre, madre, tutor legal o tienes autorización de éstos.
 
 Los usuarios menores de 18 años solo pueden usar Ema bajo supervisión del adulto responsable.
 
@@ -36,14 +36,14 @@ Ema ofrece un plan gratuito con funcionalidad limitada y planes pagos con acceso
 
 - Los pagos se procesan a través de la tienda de tu plataforma (**Google Play**, **App Store**) vía **RevenueCat**.
 - Las suscripciones se **renuevan automáticamente** salvo cancelación al menos 24 horas antes del fin del período.
-- Podés cancelar en cualquier momento desde la configuración de tu cuenta en la tienda correspondiente.
+- Puedes cancelar en cualquier momento desde la configuración de tu cuenta en la tienda correspondiente.
 - **No hacemos reembolsos** por períodos ya facturados excepto donde la ley lo requiera.
 
 ---
 
 ## 5. Uso permitido
 
-Podés usar Ema para uso personal y familiar. **No podés:**
+Puedes usar Ema para uso personal y familiar. **No puedes:**
 
 - Copiar, redistribuir, vender o retransmitir el contenido.
 - Usar la app para propósitos comerciales sin autorización escrita.
@@ -62,9 +62,9 @@ El uso de la app **no te transfiere ningún derecho de propiedad** sobre el cont
 
 ## 7. Cuenta y seguridad
 
-Sos responsable de mantener la confidencialidad de tu cuenta y contraseña, y de todas las actividades que ocurran bajo tu cuenta.
+Eres responsable de mantener la confidencialidad de tu cuenta y contraseña, y de todas las actividades que ocurran bajo tu cuenta.
 
-Si detectás un uso no autorizado, avisanos de inmediato a **appsdevlabs@gmail.com**. Podemos suspender o cancelar cuentas que violen estos términos.
+Si detectas un uso no autorizado, avísanos de inmediato a **appsdevlabs@gmail.com**. Podemos suspender o cancelar cuentas que violen estos términos.
 
 ---
 
@@ -92,11 +92,11 @@ El tratamiento de tus datos personales se rige por nuestra [Política de Privaci
 
 Ema está disponible en todo el mundo hispanohablante. Estos términos se interpretan en primer lugar bajo las leyes de tu país de residencia habitual, en lo que sean aplicables como consumidor.
 
-- Si vivís en la **Unión Europea o el EEE**, se aplican las disposiciones del GDPR y las leyes locales de defensa del consumidor.
-- Si vivís en **California**, se aplican las disposiciones del CCPA.
+- Si vives en la **Unión Europea o el EEE**, se aplican las disposiciones del GDPR y las leyes locales de defensa del consumidor.
+- Si vives en **California**, se aplican las disposiciones del CCPA.
 - Para el resto del mundo, los conflictos que no puedan resolverse por acuerdo se someterán a los tribunales del país donde AppsDevLabs tenga su sede legal principal al momento del reclamo, salvo que la ley aplicable a tu residencia disponga otra cosa.
 
-Antes de recurrir a instancias formales, contactanos a **appsdevlabs@gmail.com** para intentar una resolución amistosa.
+Antes de recurrir a instancias formales, contáctanos a **appsdevlabs@gmail.com** para intentar una resolución amistosa.
 
 ---
 
