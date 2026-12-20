@@ -30,14 +30,14 @@ Ema es una aplicación móvil desarrollada por **AppsDevLabs**, pensada para aco
 | **Tu relación con el niño** (mamá/papá/abuelo) | En el onboarding | Para personalizar mensajes interactivos |
 | **Objetivos espirituales y nivel de fe** | En el onboarding | Para sugerir el contenido más relevante |
 | **Hora preferida de recordatorio** | En el onboarding | Para enviarte una notificación local de oración a esa hora |
-| **Favoritos** | Cuando marcás contenido con ❤️ | Para mostrártelos en la pestaña Favoritos |
+| **Favoritos** | Cuando marcas contenido con ❤️ | Para mostrártelos en la pestaña Favoritos |
 
 ### Datos técnicos
 
 | Dato | Cuándo | Por qué |
 |---|---|---|
 | **Identificador de usuario** | Al iniciar sesión | Para vincular tu cuenta con tu suscripción |
-| **Estado de tu suscripción** | Cuando comprás o renovás | Para darte acceso al contenido premium |
+| **Estado de tu suscripción** | Cuando compras o renuevas | Para darte acceso al contenido premium |
 
 ### Datos que **NO** recopilamos
 
@@ -59,7 +59,7 @@ Solo para hacer que Ema funcione:
 - **Personalizar el contenido** según la edad y los objetivos del niño.
 - **Enviarte recordatorios diarios** a la hora que elegiste (notificaciones locales — no salen del dispositivo).
 - **Validar tu suscripción** para darte acceso al contenido premium.
-- **Recuperar tu cuenta** si olvidás la contraseña.
+- **Recuperar tu cuenta** si olvidas la contraseña.
 - **Mejorar la app** en función de errores reportados (sin datos personales).
 
 **No vendemos tus datos.** **No mostramos publicidad.** **No usamos tu información para fines de marketing de terceros.**
@@ -124,7 +124,7 @@ Si pensás que no respetamos alguno de tus derechos, puedes presentar una queja 
 ## 8. Retención de datos
 
 - Mientras tu cuenta esté activa, conservamos tus datos.
-- Si eliminás tu cuenta, los datos asociados se borran dentro de los 30 días.
+- Si eliminas tu cuenta, los datos asociados se borran dentro de los 30 días.
 - Datos de facturación y suscripción se conservan según los plazos legales aplicables (típicamente 5-10 años, según jurisdicción) por requerimientos fiscales.
 
 ---
@@ -147,4 +147,4 @@ Para cualquier pregunta sobre esta política o sobre cómo manejamos tu informac
 
 ---
 
-*Ema está disponible en todo el mundo hispanohablante. Esta política se interpreta bajo las leyes de tu país de residencia habitual como consumidor. Se aplican las disposiciones del GDPR si vivís en la Unión Europea o el EEE, del CCPA si vivís en California, y las leyes locales de protección al consumidor en el resto de las jurisdicciones. Si tenés un reclamo que no pueda resolverse de forma amistosa, escribinos a appsdevlabs@gmail.com para intentar resolverlo antes de recurrir a instancias formales.*
+*Ema está disponible en todo el mundo hispanohablante. Esta política se interpreta bajo las leyes de tu país de residencia habitual como consumidor. Se aplican las disposiciones del GDPR si vives en la Unión Europea o el EEE, del CCPA si vives en California, y las leyes locales de protección al consumidor en el resto de las jurisdicciones. Si tienes un reclamo que no pueda resolverse de forma amistosa, escríbenos a appsdevlabs@gmail.com para intentar resolverlo antes de recurrir a instancias formales.*
